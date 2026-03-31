@@ -1,0 +1,186 @@
+<!-- ================= INDEX.HTML ================= -->
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Nathaël</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: radial-gradient(circle at top, #3b2a1a, #1a1208);
+      color: #f5e6c8;
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    h1 {
+      font-size: 3em;
+      margin: 0;
+    }
+
+    p.subtitle {
+      color: #c89b3c;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 15px;
+    }
+
+    nav a {
+      color: #f5e6c8;
+      text-decoration: none;
+      padding: 10px 20px;
+      border: 1px solid #c89b3c;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      background: #c89b3c;
+      color: #1a1208;
+    }
+
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 60px 20px;
+    }
+    #about p {
+      white-space: pre-line;
+    }
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: #120c05;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+      transition: 0.4s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px) scale(1.03);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 20px;
+    }
+
+    .card-content h3 {
+      color: #c89b3c;
+    }
+
+    .card a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px;
+      color: #aaa;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Nathaël</h1>
+    <p class="subtitle">Modélisation 3D • Animation • Développement</p>
+  </header>
+
+  <nav>
+    <a href="#about">À propos</a>
+    <a href="#projects">Projets</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>À propos</h2>
+    <p>Pendant longtemps, je ne savais pas vers quelle voie m’orienter. J’avais des centres d’intérêt, mais aucun projet clair. C’est au moment de formuler mes vœux sur Parcoursup que j’ai commencé à réfléchir sérieusement à mon avenir et à identifier ce qui me motive réellement.
+
+Je me suis alors interrogé sur mes passions : les jeux vidéo et plus largement le contenu numérique capables de transmettre des émotions et de raconter des histoires. Cette réflexion m’a naturellement conduit à m’intéresser à la formation MMI, qui correspond précisément à ces domaines.
+
+Lors de la journée portes ouvertes, j’ai pu échanger avec des enseignants et assister à une présentation qui m’a permis de mieux comprendre les compétences développées : création de contenus numériques, développement web et réflexion sur l’expérience utilisateur. Ces trois axes sont en lien direct avec mon projet professionnel, qui est de devenir créateur de jeux vidéo. En effet, ce métier nécessite à la fois des compétences en production multimédia, en programmation et en conception d’interfaces adaptées aux utilisateurs.
+
+Actuellement en Terminale Bac Pro CIEL (Cybersécurité, Informatique et Électronique), j’ai acquis des bases solides en informatique et en logique. Ma formation m’a appris à résoudre des problèmes techniques, notamment lors de mes périodes de stage, où j’ai dû analyser et corriger différentes pannes. J’ai également développé une bonne autonomie dans l’utilisation des outils numériques.
+
+En parallèle, j’ai mené plusieurs projets personnels que je présente ci dessous : modélisation et animation 3D sur Blender, création d’objets texturés, ainsi que le développement d’un jeu sur Unreal Engine 5 avec des animations et une intelligence artificielle. Ces expériences m’ont permis de découvrir concrètement les différentes étapes de création d’un projet numérique, de la conception à la réalisation.
+
+Par ailleurs, ma pratique régulière de contenus anglophones m’a permis d’acquérir un bon niveau en anglais, notamment utile pour comprendre les langages informatiques.
+
+Au-delà des compétences techniques, je sais travailler en équipe grâce aux nombreux projets réalisés en groupe durant ma formation. J’ai également développé de la rigueur et de la persévérance. Si mon parcours a connu des moments d’hésitation, j’ai aujourd’hui pris conscience de l’importance de mon orientation et je suis pleinement investi dans mes études et mes projets.
+
+Intégrer la formation MMI représente pour moi une étape essentielle pour construire mon projet professionnel. Je souhaite apprendre à concevoir des expériences numériques afin de créer à terme de pouvoir créer du contenus capables de transmettre des émotions et de raconter des histoires.</p>
+  </section>
+
+  <section id="projects">
+    <h2>Mes projets</h2>
+
+    <div class="projects">
+
+      <div class="card">
+        <a href="projet1.html">
+          <img src="images/Projet1/hand-sign.png">
+          <div class="card-content">
+            <h3>Premier modéle et animation 3d</h3>
+            <p>Création d’un modèle 3D sur Blender, puis animation, permettant d’apprendre les bases de la modélisation, du texturing et du rigging.</p>
+          </div>
+        </a>
+      </div>
+
+      <div class="card">
+        <a href="projet2.html">
+          <img src="images/Projet2/body-and-staff.png">
+          <div class="card-content">
+            <h3>Deuxiéme modéle</h3>
+            <p>Création d’un modèle 3D avec accessoires (sceptre et casque) sur Blender, en utilisant des textures.</p>
+          </div>
+        </a>
+      </div>
+
+      <div class="card">
+        <a href="projet3.html">
+          <img src="images/Projet3/unreal-code-example.png">
+          <div class="card-content">
+            <h3>Premier jeu Unreal</h3>
+            <p>Création d’un jeu Unreal Engine 5 avec animations et IA, pour apprendre la programmation blueprint et l’animation 3D.</p>
+          </div>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email : nathael.m0812@gmail.com</p>
+  </section>
+
+  <footer>
+    © 2026
+  </footer>
+
+</body>
+</html>
